@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+
+        for(let i = 1; i <= 20; i++){
+            if(i % 2 === 0){
+                continue
+            }
+            if(i === 15){
+                break
+            }
+            console.log(i);
+        }
+
+        let j = 1
+        let sum = 0
+
+        while (j <= 50){
+            if(j % 2 !== 0){
+                sum += j
+            }
+            if(sum > 400){
+                break
+            }
+            j++
+        }
+
+        console.log(`sum is ${sum}`);
+
+        for(let x = 1; x <= 100; x++){
+            if(x % 3 == 0){
+                continue
+            }
+            if(x % 17 == 0){
+                break
+            }
+            console.log(x);
+        }
+        
+
+
+    </script>
+
+</body>
+</html>
